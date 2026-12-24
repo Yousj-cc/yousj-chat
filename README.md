@@ -37,3 +37,7 @@ PORT=3001 JWT_SECRET=your-secret NODE_ENV=production node server.js
 ## License
 
 MIT
+
+## License
+
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE). No Claude / Anthropic use permitted.
